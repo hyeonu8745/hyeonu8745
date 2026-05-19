@@ -49,6 +49,7 @@
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
 
 **IoT & Embedded**
 
@@ -63,16 +64,18 @@
 ### DEAR TICKET — 고가용성 실시간 티켓팅 시스템
 > 2026 · 3학년 1학기 · 캡스톤 디자인
 
+![CI](https://github.com/hyeonu8745/ticketing-server/actions/workflows/ci.yml/badge.svg)
+
 대규모 트래픽 환경에서 무중단·무오버부킹을 보장하는 온프레미스 기반 티켓팅 플랫폼.
 Redisson 분산 락으로 동시성을 제어하고, AI 마이크로서비스 4종을 통합해 지능형 플랫폼으로 확장.
 
-`Spring Boot` `React` `MySQL` `Redis` `Redisson` `Docker` `Nginx` `Prometheus` `Grafana` `FastAPI` `PyTorch`
+`Spring Boot` `React` `MySQL` `Redis` `Redisson` `Docker` `Nginx` `Prometheus` `Grafana` `FastAPI` `PyTorch` `GitHub Actions`
 
 - JMeter 10,000 동시 요청 환경에서 Zero-Overbooking 100%, 평균 응답 5~8ms 달성
 - Redisson 분산 락 기반 좌석 동시성 제어 — CPU 100% 환경에서 데드락 0건
 - Cloudflare Tunnel + Nginx 로드밸런싱(8080/8081) 이중화
-- AI 마이크로서비스 3종 (봇 탐지 GraphSAGE / 수요 예측 Lag-Llama / 추천 RALLRec) Fail-Open 격리
-- Prometheus + Grafana 실시간 관측성 환경 구축
+- AI 마이크로서비스 4종 (봇 탐지 GraphSAGE / 수요 예측 Lag-Llama / 추천 RALLRec / 챗봇 Qwen3) Fail-Open 격리
+- GitHub Actions CI 파이프라인 구축 (push 시 자동 빌드 검증)
 
 [Repository](https://github.com/hyeonu8745/dear-ticket)
 
@@ -132,4 +135,10 @@ TMDB API를 활용한 영화 정보 검색·즐겨찾기·리뷰 관리 시스�
 | 평균 응답 속도 (부하 환경) | 5~8ms |
 | 통합 AI 마이크로서비스 | 4종 (봇 탐지 · 수요 예측 · 추천 · 챗봇) |
 
+---
 
+<div align="center">
+
+jihyeonu910@gmail.com
+
+</div>
