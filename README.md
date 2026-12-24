@@ -1,4 +1,4 @@
-<img src="./banner.svg" alt="지현우 · System Engineer / Backend" width="100%">
+### 안녕하세요, 지현우입니다. 👋
 
 서버를 만들고, 배포하고, 안정적으로 운영하는 일에 관심이 있습니다.
 
