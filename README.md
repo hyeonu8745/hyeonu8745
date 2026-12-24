@@ -1,7 +1,6 @@
 <img src="./banner.svg" alt="지현우 · System Engineer / Backend" width="100%">
 
-인하공업전문대학 컴퓨터시스템공학과 재학 중입니다.<br>
-시스템 엔지니어와 백엔드 개발자를 목표로, 직접 만들고 배포하고 운영해 보며 배웁니다.
+서버를 만들고, 배포하고, 안정적으로 운영하는 일에 관심이 있습니다.
 
 [![Blog](https://img.shields.io/badge/Blog-101c2e?style=for-the-badge&logo=tistory&logoColor=white)](https://jhuhub.tistory.com)
 
