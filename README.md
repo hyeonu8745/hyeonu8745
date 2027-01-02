@@ -24,3 +24,5 @@
 ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**AI 활용:** Claude, ChatGPT, Gemini로 코드를 작성하고, 직접 실행하고 테스트해 확인한 뒤 배포합니다.
